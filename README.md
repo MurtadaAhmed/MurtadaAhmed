@@ -1,38 +1,44 @@
 # Hi, I'm Murtada
 
-Technical Project Manager at Telus Digital, delivering AI tools end-to-end — business case, build, security review, and handover. I write the automation myself rather than just managing it, and I work with the security team before anything goes live to check integrations, redact sensitive data, and close open gaps.
+Technical Project Manager at Telus Digital. I work on AI tools from start to finish: business case, building the automation, security review, and handover. I write the code myself rather than just coordinating it, and I sit with the security team before each launch to check integrations, make sure sensitive data is handled properly, and close any gaps before things go live.
 
-My background is in Python backend development. Over the past couple of years I've been moving toward infrastructure and security — running a home Ubuntu server (Apache, Axigen mail server, DNS, firewalls), studying systems security, and building tools with a focus on how things can go wrong and how to design against it.
+My background is Python backend development. Over the past couple of years I've been getting more into infrastructure and security. I set up a home server on Ubuntu with Apache, a mail server, DNS records and firewall rules, and found I really enjoyed that side of things. Now I'm leaning into it more deliberately.
 
 ---
 
 ## What I'm working on
 
-**Internet Society Fellowship in Systems Security — Candidate**
-Completed the pre-fellowship training and submitted a project proposal. The project: build a deliberately vulnerable AI assistant connected to business data and tools, run it through the OWASP Top 10 for LLM Applications, then harden it and document each control. Stack is Python + FastAPI in Docker Compose, a local Ollama model (data stays on-machine), PostgreSQL for documents, pytest regression tests for each attack scenario, and GitHub Actions for CI and security scans.
+**Internet Society Fellowship in Systems Security (Candidate)**
 
-**Google Professional Machine Learning Engineer** — studying, exam in January 2027
+Completed the pre-fellowship training and submitted my project plan. The idea is to build an AI assistant that is intentionally vulnerable, run it through the OWASP Top 10 for LLM Applications to show each attack in action, then harden it and write up what works and why. Stack is Python and FastAPI running in Docker Compose, a local Ollama model so nothing leaves the machine, PostgreSQL for documents, pytest tests for each attack case, and GitHub Actions for CI and security scans.
 
-**Google Agentic AI Architecture** — studying, exam in March 2027
+**Google Professional Machine Learning Engineer** - currently studying, exam in January 2027
+
+**Google Agentic AI Architecture** - currently studying, exam in March 2027
 
 ---
 
 ## Projects
 
 **[Image Relevance Engine](https://github.com/MurtadaAhmed/flyrank-capstone-image-relevance)**
-Semantic image-to-blog-post matching using Google Gemini embeddings and cosine similarity. Built at FlyRank AI as a backend AI engineering intern. Full stack in Docker Compose with isolated networks and secrets via environment variables only. Logged every API call and model decision to JSON; confidence-threshold guard rejects weak matches; each failure case becomes a pytest regression test. Finished at 75% Top-1 Precision on a labelled evaluation set. Secrets and dependency scan on every GitHub Actions run.
+
+Built this during my internship at FlyRank AI. It matches images to blog posts using Google Gemini embeddings and cosine similarity. The whole stack runs in Docker Compose with isolated networks, secrets only via environment variables, nothing hardcoded. I logged every API call and model decision so you can trace any issue end-to-end. Added a confidence threshold that rejects weak matches, and turned each failure case into a pytest regression test. Finished at 75% Top-1 Precision on a labelled set. GitHub Actions runs a secrets and dependency scan on every push.
 
 **KPI Intelligence Dashboard** *(Telus Digital)*
-AI-powered dashboard for 10 team leads and 170 agents across 16 client accounts. Built with Fuel iX and Google Apps Script connected to the ServiceNow API. API access scoped per integration, credentials outside source code, every AI decision logged for audit. Delivered end-to-end from business case to UAT and training. Projected savings: 83 hours/month. Rated 5/5 by team leads.
+
+Dashboard for 10 team leads and 170 agents across 16 client accounts. Built with Fuel iX and Google Apps Script talking to the ServiceNow API. API access is scoped per integration, credentials never touch source code, and every AI decision gets logged. I ran it through UAT, trained the users, and handed it over. Saving about 83 hours a month. Team leads rated it 5 out of 5.
 
 **Change-Ticket Documentation Automation** *(Telus Digital)*
-Automated change-ticket documentation across 149 accounts using Apps Script and the ServiceNow API. Rate-aware API calls, credentials managed outside source, full audit trail in Google Sheets with email confirmations to account managers on every update.
+
+Automated documentation across 149 accounts using Apps Script and the ServiceNow API. Rate-aware calls, credentials outside source, full change log in Google Sheets with email confirmations to account managers on every update.
 
 **[AI Sheet Copilot](https://github.com/MurtadaAhmed/Google-Sheet-Custom-AI-Copilot)**
-AI copilot integrated into Google Sheets for automated data processing. Controlled API access with an allowlist of permitted action types to prevent unintended writes.
+
+AI copilot built into Google Sheets. Controlled API access with an allowlist of action types so it can only do what it is supposed to do.
 
 **Self-Hosted Ubuntu Server**
-Personal server running Apache and an Axigen mail server. Set up TLS, configured MX, SPF, DKIM and DMARC records, managed firewall rules with iptables/ufw. Good practice in Linux administration and understanding how HTTP and SMTP traffic actually flows.
+
+Personal project. Running Apache and an Axigen mail server on Ubuntu. Set up TLS, MX, SPF, DKIM and DMARC records, and firewall rules with iptables/ufw. Good way to actually see how HTTP and SMTP traffic moves rather than just reading about it.
 
 ---
 
@@ -57,9 +63,9 @@ Personal server running Apache and an Axigen mail server. Set up TLS, configured
 - Automation Pro II (Foundations Level 2)
 
 **Leadership & Process**
-- Beyond Leadership Development Program — Axialent
-- Situational Leadership Excellence, SLX — Ken Blanchard
-- Lean Six Sigma Yellow Belt — Telus Digital
+- Beyond Leadership Development Program, Axialent
+- Situational Leadership Excellence (SLX), Ken Blanchard
+- Lean Six Sigma Yellow Belt, Telus Digital
 
 **Other**
 - SoftUni Python Software Engineer Program
