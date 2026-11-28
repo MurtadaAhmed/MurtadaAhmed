@@ -1,19 +1,19 @@
 # Hi, I'm Murtada
 
-Technical Project Manager at Telus Digital, delivering AI tools end-to-end — business case, build, security review, and handover. I write the automation myself rather than just managing it, and I work with the security team before anything goes live to check integrations, redact sensitive data, and close open gaps.
+Technical Project Manager at Telus Digital, delivering AI tools end-to-end, business case, build, security review, and handover. I write the automation myself rather than just managing it, and I work with the security team before anything goes live to check integrations, redact sensitive data, and close open gaps.
 
-My background is in Python backend development. Over the past couple of years I've been moving toward infrastructure and security — running a home Ubuntu server (Apache, Axigen mail server, DNS, firewalls), studying systems security, and building tools with a focus on how things can go wrong and how to design against it.
+My background is in Python backend development. Over the past couple of years I've been moving toward infrastructure and security, running a home Ubuntu server (Apache, Axigen mail server, DNS, firewalls), studying systems security, and building tools with a focus on how things can go wrong and how to design against it.
 
 ---
 
 ## What I'm working on
 
-**Internet Society Fellowship in Systems Security — Candidate**
+**Internet Society Fellowship in Systems Security - Candidate**
 Completed the pre-fellowship training and submitted a project proposal. The project: build a deliberately vulnerable AI assistant connected to business data and tools, run it through the OWASP Top 10 for LLM Applications, then harden it and document each control. Stack is Python + FastAPI in Docker Compose, a local Ollama model (data stays on-machine), PostgreSQL for documents, pytest regression tests for each attack scenario, and GitHub Actions for CI and security scans.
 
-**Google Professional Machine Learning Engineer** — studying, exam in January 2027
+**Google Professional Machine Learning Engineer** - studying, exam in January 2027
 
-**Google Agentic AI Architecture** — studying, exam in March 2027
+**Google Agentic AI Architecture** - studying, exam in March 2027
 
 ---
 
